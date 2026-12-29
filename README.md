@@ -147,4 +147,4 @@ Includes:
 **Name:** Ragini Boya  
 **Course:** Data Science — GUVI  
 **Project Type:** End-to-End Data Analytics Project
-
+> **Note:** The dataset does not contain a `Booking_Status` column, so booking behaviour is analysed using `Transaction_Type` (Primary/Secondary) and property counts by micro-market, sales channel, and possession status.
