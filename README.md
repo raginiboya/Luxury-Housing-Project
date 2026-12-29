@@ -1,5 +1,7 @@
 # 🏡 Luxury Housing Market Analysis Project
 
+![Luxury Housing Market Dashboard](Luxuryhousing_dashboard.png)
+
 ## 📌 Project Overview
 
 This is an end-to-end Data Analytics project that analyzes luxury housing market data in Bangalore. The project demonstrates the complete data pipeline including data cleaning, SQL database operations, and interactive dashboard development using Power BI.
